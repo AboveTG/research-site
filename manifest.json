@@ -1,5 +1,38 @@
 [
   {
+    "title": "CMMC Maturity Level 2 Certification Preparation Guide",
+    "niche": "Cybersecurity & Compliance",
+    "cat_key": "compliance",
+    "cat_label": "Audits & Compliance",
+    "summary": "Executive Summary Cybersecurity Maturity Model Certification (CMMC) Level 2 mandates full implementation of all 110 security requirements specified in NIST SP 800-171 Rev 2 ac...",
+    "slug": "cmmc-maturity-level-2-certification-preparation-guide",
+    "published_date": "2026-11-29",
+    "certainty_pct": 100.0,
+    "decision_uuid": "6b2f7de6-3d63-4a45-bb95-f7d2091b3960"
+  },
+  {
+    "title": "Enterprise ERP Migration Security Compliance Checklist",
+    "niche": "Enterprise Software & Risk",
+    "cat_key": "compliance",
+    "cat_label": "Audits & Compliance",
+    "summary": "Executive Summary Enterprise ERP migrations carrying a total cost of ownership (TCO) between $15M and $50M suffer a 55% failure rate driven by security architecture fragmentat...",
+    "slug": "enterprise-erp-migration-security-compliance-checklist",
+    "published_date": "2026-11-29",
+    "certainty_pct": 100.0,
+    "decision_uuid": "db95944c-2d93-4a99-a702-aa386c23f313"
+  },
+  {
+    "title": "Commercial Fleet Liability Insurance Underwriting Checklist",
+    "niche": "Commercial Insurance",
+    "cat_key": "risk",
+    "cat_label": "Cyber Risk & Coverage",
+    "summary": "Executive Summary Commercial fleet liability underwriting requires an uncompromising, data-driven approach to mitigate systemic loss-ratio deterioration. Current commercial au...",
+    "slug": "commercial-fleet-liability-insurance-underwriting-checklist",
+    "published_date": "2026-11-29",
+    "certainty_pct": 100.0,
+    "decision_uuid": "a1270887-b626-423e-ab82-5e81b70fab87"
+  },
+  {
     "title": "Third Party Risk Management Workflow Automation Guide",
     "niche": "Enterprise Software & Risk",
     "cat_key": "compliance",
