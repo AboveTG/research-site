@@ -1,5 +1,16 @@
 [
   {
+    "title": "Enterprise Endpoint Detection Response Platform Pricing Analysis",
+    "niche": "Cybersecurity & Compliance",
+    "cat_key": "compliance",
+    "cat_label": "Audits & Compliance",
+    "summary": "Executive Summary Enterprise Endpoint Detection and Response (EDR) deployment is a deterministic underwriting control. Cyber insurance carriers mandate continuous behavioral t...",
+    "slug": "enterprise-endpoint-detection-response-platform-pricing-analysis",
+    "published_date": "2026-12-02",
+    "certainty_pct": 100.0,
+    "decision_uuid": "27ffd8ef-99c0-43ab-8d9c-f3f307de8181"
+  },
+  {
     "title": "CMMC Maturity Level 2 Certification Preparation Guide",
     "niche": "Cybersecurity & Compliance",
     "cat_key": "compliance",
