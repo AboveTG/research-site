@@ -1,5 +1,16 @@
 [
   {
+    "title": "Enterprise Application Security Testing Tool Selection Guide",
+    "niche": "Cybersecurity & Compliance",
+    "cat_key": "compliance",
+    "cat_label": "Audits & Compliance",
+    "summary": "Executive Summary Enterprise application security testing tool selection is not an IT procurement exercise; it is a balance-sheet defense mechanism. Under current cyber-insura...",
+    "slug": "enterprise-application-security-testing-tool-selection-guide",
+    "published_date": "2026-12-09",
+    "certainty_pct": 100.0,
+    "decision_uuid": "cd73c8a3-c2f3-4203-adc1-1f9272b26fc1"
+  },
+  {
     "title": "Enterprise Data Privacy Management Tool Comparison",
     "niche": "Enterprise Software & Risk",
     "cat_key": "compliance",
